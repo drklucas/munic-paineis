@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MUNIC: capacidades estatais em pequenos municípios</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+</head>
+<body>
+<header class="topo">
+  <div class="topo-texto">
+    <h1>Capacidades estatais em pequenos municípios brasileiros</h1>
+    <p>Painéis com dados da Pesquisa de Informações Básicas Municipais (MUNIC/IBGE)</p>
+  </div>
+  <nav id="abas" aria-label="Painéis"></nav>
+</header>
+
+<section class="filtros" id="filtros" aria-label="Filtros">
+  <label id="f-ind" hidden>Indicador
+    <select id="sel-ind"></select>
+  </label>
+  <label id="f-porte">Porte (até)
+    <select id="sel-porte"></select>
+  </label>
+  <label id="f-uf">UF
+    <select id="sel-uf"></select>
+  </label>
+  <button type="button" id="limpar" class="botao-texto">Limpar filtros</button>
+</section>
+
+<main id="conteudo">
+  <p class="carregando" id="carregando">Carregando os dados…</p>
+</main>
+
+<footer class="rodape">
+  <p>Fonte: IBGE, Pesquisa de Informações Básicas Municipais (MUNIC), 2004–2025. <span id="exportado"></span></p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
